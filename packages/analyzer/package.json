@@ -1,6 +1,5 @@
 {
   "name": "@webaudio/analyzer",
-  "private": false,
   "version": "0.1.0",
   "engines": {
     "node": ">=16"
