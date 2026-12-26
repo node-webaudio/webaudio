@@ -9,18 +9,18 @@
   },
   "private": true,
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@jscutlery/semver": "3.4.1",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@jscutlery/semver": "7.1.0",
     "husky": "^9.1.7",
-    "nx": "16.4.2",
+    "nx": "^24.2.1",
     "nx-cloud": "latest"
   },
   "workspaces": [
     "packages/*"
   ],
   "dependencies": {
-    "@nx/devkit": "16.10.0"
+    "@nx/devkit": "23.3.3"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }
